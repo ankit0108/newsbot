@@ -1,0 +1,11 @@
+psycopg[binary]
+python-dotenv
+feedparser
+trafilatura
+requests
+fastapi
+uvicorn[standard]
+psycopg_pool
+python-dotenv
+sentence-transformers
+numpy
